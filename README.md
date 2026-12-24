@@ -4,7 +4,7 @@ Everything from the EFILive V8 `.ctz` unlock project, grouped for future use/ref
 the reverse-engineering analysis, the working unlock program, all research/test scripts,
 extracted documentation, screenshots, and the tune files themselves.
 
-**Outcome:** a locked EFILive V8 `.ctz` tune (Cummins CM2350A CSP5) was made fully
+**Outcome:** a locked EFILive V8 `.ctz` tune (Cummins CM849 CSP5) was made fully
 viewable/editable in V8 **with no master FlashScan/AutoCal connected**, by re-scrambling
 the data under the unlocked key — not just flipping the security flag. Confirmed at runtime.
 
